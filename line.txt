@@ -1,0 +1,1 @@
+print('\n'.join(''.join(' .:-=+*#%@'[__import__('functools').reduce(lambda a,_:(a[0]*a[0]+c,a[1]+(abs(a[0])<2)),range(36),(0j,0))[1]//4] for x in range(80) for c in [complex(x/35-2.05,y/20-1)]) for y in range(40)))
